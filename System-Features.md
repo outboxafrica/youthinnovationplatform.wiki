@@ -1,1 +1,1 @@
-[System features](https://github.com/outboxafrica/youthinnovationplatform/wiki/System-Features_Sidebar/_edit)
+Details the core features of the Youth Innovation Platform
