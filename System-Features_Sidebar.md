@@ -1,1 +1,0 @@
-Documents the core features of the Youth Innovaation Platform
