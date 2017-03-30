@@ -21,7 +21,9 @@ Other user classes include the following:
 
 **Investor:** This one is an individual that works for an investment firm. It is usually one that invests in entrepreneurs solving civic or social problems. They are mainly based out of Nairobi and come to Uganda once in a while to scout potential leads. If in Uganda, they are mainly development organisations.
 
-**Community hub manager:** This is an individual that works at a community hub. They are usually aged 27+ and either have a physical location, or a virtual platform. These can include incubators, coworking spaces, accelerators and community groups that sometimes discuss online. 
+**Community hub manager:** This is an individual that works at a community hub. They are usually aged 27+ and either have a physical location, or a virtual platform. 
+
+**Community Hub:** These can be physical locations or virtual platforms from which innovators can get the necessary requirements they need to kick-start their startups.These can include incubators, coworking spaces, accelerators and community groups that sometimes discuss online. 
 
 **Program manager:** This is an individual/s that understands the ropes around the entrepreneurship community in Uganda. They are usually aged 28+. This one helps steer the vision for the product.
 
