@@ -1,1 +1,0 @@
-A verified program manager or system administrator, given that I click the profile icon on the main menu, I should see an additional option of administrator. Clicking this menu item should later take me to the user management page where I can assign permissions and add users
