@@ -64,3 +64,7 @@ Clicking administration should show him the administrative interface with catego
 **REQ-2:** When editing any listing, the system administrator can change all the fields related to that listing
 
 **REQ-3:** A system admin user role should be created by default
+
+## Admin Dashboard
+
+A verified program manager or system administrator, given that I click the profile icon on the main menu, I should see an additional option of administrator. Clicking this menu item should later take me to the user management page where I can assign permissions and add users
